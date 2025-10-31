@@ -1,0 +1,9 @@
+[gd_scene load_steps=2 format=3 uid="uid://be5fbstmq847o"]
+
+[ext_resource type="Script" uid="uid://d0r81c881mkep" path="res://point_grid_generator.gd" id="1_cjohw"]
+
+[node name="Node3D" type="Node3D"]
+script = ExtResource("1_cjohw")
+
+[node name="Camera3D" type="Camera3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 0.9010543, 0.43370628, 0, -0.43370628, 0.9010543, 0, 1.0857013, 2.0333204)
